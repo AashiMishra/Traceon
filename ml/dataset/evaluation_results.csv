@@ -1,0 +1,4 @@
+model,precision,recall,f1_score,true_negatives,false_positives,false_negatives,true_positives
+Rule Based,1.0,0.8052,0.8921,77,0,15,62
+Isolation Forest,1.0,0.4805,0.6491,77,0,40,37
+Hybrid,1.0,0.8961,0.9452,77,0,8,69
